@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+plotly
+reportlab
+fpdf2
+pypdf
+PyPDF2
+pdfplumber
